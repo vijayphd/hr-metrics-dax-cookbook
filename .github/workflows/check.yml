@@ -1,0 +1,24 @@
+name: check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Data and expected values regenerate identically
+        run: |
+          python generate.py
+          git diff --exit-code -- data expected-values.md
+      - name: measures.dax is up to date and every DAX block is balanced
+        run: python build_measures.py --check
+      - name: Theme file is valid JSON
+        run: python -c "import json; json.load(open('theme/hr-dashboard-theme.json'))"

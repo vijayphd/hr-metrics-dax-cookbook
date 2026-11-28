@@ -1,0 +1,20 @@
+{
+  "name": "HR Metrics Cookbook",
+  "dataColors": ["#2B4C7E", "#E08E45", "#5B8E7D", "#C0392B", "#8E6C8A", "#9FB3C8", "#D4A373", "#4F6D7A"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2933",
+  "tableAccent": "#2B4C7E",
+  "good": "#5B8E7D",
+  "neutral": "#E0B040",
+  "bad": "#C0392B",
+  "maximum": "#2B4C7E",
+  "center": "#E8EEF5",
+  "minimum": "#C0392B",
+  "null": "#BFC5CC",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#1F2933" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1F2933" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1F2933" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#52606D" }
+  }
+}
