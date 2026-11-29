@@ -2,7 +2,7 @@
 
 # HR Metrics DAX Cookbook
 
-**Tested DAX recipes for 50 HR measures in Power BI (headcount, turnover, retention, tenure, diversity, pay equity, absence, training and recruitment) with a ready-made HR star schema and an expected value for every measure, so you know your numbers are right.**
+**DAX recipes for 50 HR measures in Power BI (headcount, turnover, retention, tenure, diversity, pay equity, absence, training and recruitment) with a ready-made HR star schema and an expected value for every measure, so you can check your numbers against a known answer.**
 
 [![check](https://github.com/vijayphd/hr-metrics-dax-cookbook/actions/workflows/check.yml/badge.svg)](https://github.com/vijayphd/hr-metrics-dax-cookbook/actions/workflows/check.yml)
 [![Power BI](https://img.shields.io/badge/Power%20BI-DAX-F2C811.svg?logo=powerbi&logoColor=black)](measures.dax)
