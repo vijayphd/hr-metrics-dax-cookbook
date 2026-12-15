@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "HR Metrics DAX Cookbook"
+abstract: "50 DAX measures for HR dashboards in Power BI, a seeded star-schema dataset with an expected value for every measure, Tableau equivalents and a report theme."
+authors:
+  - name: "Vijayakumar P"
+    website: "https://vijayphd.com"
+license: MIT
+repository-code: "https://github.com/vijayphd/hr-metrics-dax-cookbook"
+url: "https://github.com/vijayphd/hr-metrics-dax-cookbook"
