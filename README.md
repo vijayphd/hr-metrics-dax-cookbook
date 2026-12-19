@@ -93,4 +93,4 @@ Code and DAX are [MIT](LICENSE). The data is [CC BY 4.0](LICENSE-DATA). All peop
 
 ---
 
-<sub>Made by [Dr. Vijayakumar P](https://vijayphd.com) · Ph.D. (Management), MBA, UGC JRF · Microsoft Certified: Power BI Data Analyst Associate · free open textbooks at [yuvijen.com](https://yuvijen.com) · [YouTube](https://www.youtube.com/@Yuvijen) · [LinkedIn](https://www.linkedin.com/in/vijaymbaphd)</sub>
+<sub>Made by [Dr. Vijayakumar P](https://vijayphd.com) · Ph.D. (Management), MBA, UGC JRF · Microsoft Certified: Power BI Data Analyst Associate · free open textbooks at [yuvijen.com](https://yuvijen.com) · [YouTube](https://www.youtube.com/@profvijayphd) · [LinkedIn](https://www.linkedin.com/in/vijaymbaphd)</sub>
